@@ -62,7 +62,7 @@ return {
     "Avynerjuan2012", -- Avyner 13/11/26 31/03/54
     "Pico3006", -- Aranha 15/11/26 02/04/54
     "mari_mariamaa", -- joaoexe77 18/11/26 05/04/54
-    "Nik4_iy", -- energetic_flamingo_32124 24/11/26 24/12/26
+    "Nik4_iy", -- DARK 29/11/26 29/12/26
     "111", -- localhost4 25/11/26 02/12/26
     "kauaenay", -- kaue082039 25/11/26 02/12/26
     "Joaoking887", -- joaoexe66 26/11/26 13/04/54
