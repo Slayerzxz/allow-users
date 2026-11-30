@@ -70,5 +70,6 @@ return {
     "Manu451854", -- Mayara01 27/11/26 14/04/54
     "MONOBOL_PRIME", -- magrinkk_12 27/11/26 04/12/26
     "monica_hikari", -- enzo024263 28/11/26 05/12/26
-    "lucasphelipeaug2" -- sushi.ffx 28/11/26 05/12/26
+    "lucasphelipeaug2", -- sushi.ffx 28/11/26 05/12/26
+    "ligapra_90028922" -- Mkzinho0 30/11/26 03/12/26
 }
