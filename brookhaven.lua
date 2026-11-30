@@ -59,7 +59,7 @@ return {
     "matheus_itz00", -- 𝑻𝒔𝒖𝒌𝒊¹⁷ 07/11/26 03/08/29 Mod Tsuki¹⁷
     "kawazaki2812", -- KAIOR MENINO DE PROGRAMA 07/11/26 24/03/54 Kaio Moderator
     "DOMINGOS4440", -- 𝙳𝙾𝙽𝙾 𝙳𝙰 𝙵𝙻𝙰𝚂𝙷𝙾 13/11/26 31/03/54 CLAUDINHXZ ADM
-    "Avynerjuan2012", -- Avyner 13/11/26 31/03/54
+    "Avynerjuan2012", -- 𝓓𝓫𝓪𝓬𝓸𝓷 30/11/26 17/04/54 DBACON ADMIN
     "Pico3006", -- Aranha 15/11/26 02/04/54
     "mari_mariamaa", -- joaoexe77 18/11/26 05/04/54
     "Nik4_iy", -- DARK 29/11/26 29/12/26
