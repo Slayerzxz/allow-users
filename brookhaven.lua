@@ -72,5 +72,6 @@ return {
     "monica_hikari", -- enzo024263 28/11/26 05/12/26
     "lucasphelipeaug2", -- sushi.ffx 28/11/26 05/12/26
     "ligapra_90028922", -- Mkzinho0 30/11/26 03/12/26
-    "enzokabz_1" -- enzinhodacocacola_65832 30/11/26 07/12/26
+    "enzokabz_1", -- enzinhodacocacola_65832 30/11/26 07/12/26
+    "pls_sae90livki" -- strogonoffzin_ 30/11/26 07/12/26
 }
