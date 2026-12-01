@@ -46,13 +46,9 @@ return {
     "AMINNA343", -- Inapropriad2 23/10/26 10/03/54 o impróprio
     "Auraz_182", -- DANONE💤 23/10/26 10/03/54 Mod Danone
     "reulparerylemr9", -- Fz 25/10/26 12/03/54
-    "vJPPbJDzqvK", -- 愛⳻ ︩⳺ 02/11/26 01/12/26 Dono do xvideos
     "Misa_fane7", -- Dante_khaos 25/10/26 12/03/54 SHINIGAMI ☠️
     "DaHeAi16", -- @Bryzz 29/10/26 16/03/54 DONO DO ROBLOX
     "Ak_74OutraConta", -- ~{🫪[🫸★Ak-74 ★🫷]🫪}~ 28/10/26 14/03/54
-    "REIDAVIGAMERLIN", -- ꧁꧅𝐃𝐱2๖ۣۜ𝓟𝓡𝜣 01/11/26 01/12/26
-    "alexsanndro123", -- Guxtavin$ 01/11/26 01/12/26
-    "Mikael08022", -- ༺꧁¿✞𝑴𝑰𝑲𝑨𝑬𝑳✞?꧂༻ 01/11/26 01/12/26
     "alisson02125", -- WIN BESTA FERA 💅 03/11/26 21/03/54 Admin
     "wafaa6tj830", -- Gabb1d_gb💮 02/11/26 01/01/27 Dkzin7
     "jvzintemporario", -- Jvzin 06/11/26 23/03/54 frente da moderação
