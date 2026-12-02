@@ -69,5 +69,6 @@ return {
     "enzokabz_1", -- enzinhodacocacola_65832 30/11/26 07/12/26
     "pls_sae90livki", -- strogonoffzin_ 30/11/26 07/12/26
     "Tokio8396", -- x_rodr_x 01/12/26 08/12/26
-    "Linskooooo" -- linskooo_ 01/12/26 08/12/26
+    "Linskooooo", -- linskooo_ 01/12/26 08/12/26
+    "kauezin027892" -- lukinhae67 02/12/26 09/12/26
 }
