@@ -51,7 +51,7 @@ return {
     "alisson02125", -- WIN BESTA FERA 💅 03/11/26 21/03/54 Admin
     "wafaa6tj830", -- Gabb1d_gb💮 02/11/26 01/01/27 Dkzin7
     "jvzintemporario", -- Jvzin 06/11/26 23/03/54 frente da moderação
-    "matheus_itz00", -- 𝑻𝒔𝒖𝒌𝒊¹⁷ 07/11/26 03/08/29 Mod Tsuki¹⁷
+    "matheus_itz00", -- 𝑻𝒔𝒖𝒌𝒊¹⁷ 12/12/26 22/12/26
     "kawazaki2812", -- KAIOR MENINO DE PROGRAMA 07/11/26 24/03/54 Kaio Moderator
     "DOMINGOS4440", -- 𝙳𝙾𝙽𝙾 𝙳𝙰 𝙵𝙻𝙰𝚂𝙷𝙾 13/11/26 31/03/54 CLAUDINHXZ ADM
     "Avynerjuan2012", -- 𝓓𝓫𝓪𝓬𝓸𝓷 30/11/26 17/04/54 DBACON ADMIN
