@@ -31,7 +31,6 @@ return {
     "phlone4", -- Ph_di 05/10/26 20/02/54
     "morangoaoleitejr", -- Jvzin 06/10/26 20/02/54
     "kaikeZIM71", -- Kaike333 06/10/26 21/02/54
-    "Arthurenz5", -- sunriseray 06/10/26 06/12/26
     "IsukuMidor1ya", -- ⭒𝐍𝐄𝐗𝐔𝐒 08/10/26 04/07/29
     "sixsevenr6767", -- Kawê 09/10/26 24/02/54 Moderador
     "sehae2073567", -- Vxry 09/10/26 05/07/29
@@ -61,14 +60,5 @@ return {
     "Nik4_iy", -- DARK 29/11/26 29/12/26
     "Joaoking887", -- joaoexe66 26/11/26 13/04/54
     "Apenas_eu362", -- Ticket King 27/11/26 23/08/29 farma aura
-    "Manu451854", -- Mayara01 27/11/26 14/04/54
-    "MONOBOL_PRIME", -- magrinkk_12 27/11/26 04/12/26
-    "monica_hikari", -- enzo024263 28/11/26 05/12/26
-    "lucasphelipeaug2", -- sushi.ffx 28/11/26 05/12/26
-    "ligapra_90028922", -- Mkzinho0 30/11/26 03/12/26
-    "enzokabz_1", -- enzinhodacocacola_65832 30/11/26 07/12/26
-    "pls_sae90livki", -- strogonoffzin_ 30/11/26 07/12/26
-    "Tokio8396", -- x_rodr_x 01/12/26 08/12/26
-    "Linskooooo", -- linskooo_ 01/12/26 08/12/26
-    "kauezin027892" -- lukinhae67 02/12/26 09/12/26
+    "Manu451854" -- Mayara01 27/11/26 14/04/54
 }
