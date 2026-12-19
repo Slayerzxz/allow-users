@@ -61,5 +61,6 @@ return {
     "Joaoking887", -- joaoexe66 19/12/26 06/05/54 ADM
     "Apenas_eu362", -- Ticket King 27/11/26 23/08/29 farma aura
     "Manu451854", -- Mayara01 27/11/26 14/04/54
-    "Arthurenz5" -- ꧁༒j𝓶รℝock༒꧂ 19/12/26 06/05/54
+    "Arthurenz5", -- ꧁༒j𝓶รℝock༒꧂ 19/12/26 06/05/54
+    "VITORFFPRO123" -- ! 𝙽𝚣𝚡 19/12/26 06/05/54 Nzx O Mas Brabo
 }
