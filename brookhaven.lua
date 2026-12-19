@@ -60,5 +60,6 @@ return {
     "Nik4_iy", -- DARK 29/11/26 29/12/26
     "Joaoking887", -- joaoexe66 19/12/26 06/05/54 ADM
     "Apenas_eu362", -- Ticket King 27/11/26 23/08/29 farma aura
-    "Manu451854" -- Mayara01 27/11/26 14/04/54
+    "Manu451854", -- Mayara01 27/11/26 14/04/54
+    "Arthurenz5" -- ꧁༒j𝓶รℝock༒꧂ 19/12/26 06/05/54
 }
