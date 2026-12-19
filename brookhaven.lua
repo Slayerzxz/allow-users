@@ -58,7 +58,7 @@ return {
     "Pico3006", -- Aranha 15/11/26 02/04/54
     "mari_mariamaa", -- joaoexe77 18/11/26 05/04/54
     "Nik4_iy", -- DARK 29/11/26 29/12/26
-    "Joaoking887", -- joaoexe66 26/11/26 13/04/54
+    "Joaoking887", -- joaoexe66 19/12/26 06/05/54 ADM
     "Apenas_eu362", -- Ticket King 27/11/26 23/08/29 farma aura
     "Manu451854" -- Mayara01 27/11/26 14/04/54
 }
