@@ -65,5 +65,6 @@ return {
     "cubel_artigo244", -- Dh 20/12/26 19/01/27
     "antoniogamerbo", -- energetic_flamingo_32124 21/12/26 28/12/26
     "vJPPbJDzqvK", -- davzinkkk. 22/12/26 29/12/26
-    "talysonsil" -- Baiano 24/12/26 11/05/54 ADM
+    "talysonsil", -- Baiano 24/12/26 11/05/54 ADM
+    "Mikael08022" -- mikael086744 26/12/26 02/01/27
 }
