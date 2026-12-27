@@ -66,5 +66,6 @@ return {
     "antoniogamerbo", -- energetic_flamingo_32124 21/12/26 28/12/26
     "vJPPbJDzqvK", -- davzinkkk. 22/12/26 29/12/26
     "talysonsil", -- Baiano 24/12/26 11/05/54 ADM
-    "Mikael08022" -- mikael086744 26/12/26 02/01/27
+    "Mikael08022", -- mikael086744 26/12/26 02/01/27
+    "ligapra_90028922" -- mkzinho06369 27/12/26 03/01/27
 }
