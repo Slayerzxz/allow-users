@@ -56,14 +56,12 @@ return {
     "Avynerjuan2012", -- 𝓓𝓫𝓪𝓬𝓸𝓷 30/11/26 17/04/54 DBACON ADMIN
     "Pico3006", -- Aranha 15/11/26 02/04/54
     "mari_mariamaa", -- joaoexe77 18/11/26 05/04/54
-    "Nik4_iy", -- DARK 29/11/26 29/12/26
     "Joaoking887", -- joaoexe66 19/12/26 06/05/54 ADM
     "Apenas_eu362", -- Ticket King 27/11/26 23/08/29 farma aura
     "Manu451854", -- Mayara01 27/11/26 14/04/54
     "Arthurenz5", -- ꧁༒j𝓶รℝock༒꧂ 19/12/26 06/05/54
     "VITORFFPRO123", -- ! 𝙽𝚣𝚡 19/12/26 06/05/54 Nzx O Mas Brabo
     "cubel_artigo244", -- Dh 20/12/26 19/01/27
-    "vJPPbJDzqvK", -- davzinkkk. 22/12/26 29/12/26
     "talysonsil", -- Baiano 24/12/26 11/05/54 ADM
     "Mikael08022", -- mikael086744 26/12/26 02/01/27
     "ligapra_90028922", -- mkzinho06369 27/12/26 03/01/27
