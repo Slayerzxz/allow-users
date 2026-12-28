@@ -67,5 +67,6 @@ return {
     "talysonsil", -- Baiano 24/12/26 11/05/54 ADM
     "Mikael08022", -- mikael086744 26/12/26 02/01/27
     "ligapra_90028922", -- mkzinho06369 27/12/26 03/01/27
-    "Vetzoy125" -- 7_vetz_39779 28/12/26 04/01/27
+    "Vetzoy125", -- 7_vetz_39779 28/12/26 04/01/27
+    "Davi77177777" -- original_smpp27 28/12/26 04/01/27
 }
