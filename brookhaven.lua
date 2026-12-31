@@ -51,5 +51,6 @@ return {
     "VITORFFPRO123", -- ! 𝙽𝚣𝚡 19/12/26 06/05/54 Nzx O Mas Brabo
     "cubel_artigo244", -- Dh 20/12/26 19/01/27
     "talysonsil", -- Baiano 24/12/26 11/05/54 ADM
-    "vinizim398" -- sadxzz_._44657 30/12/26 06/01/27
+    "vinizim398", -- sadxzz_._44657 30/12/26 06/01/27
+    "cleitin43998" -- miguelito045451 30/12/26 06/01/27
 }
