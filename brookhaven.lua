@@ -1,45 +1,35 @@
 return {
-    "ByteCodeDev777", -- TheLenda 30/12/2050 Dona Slayer
     "StaffordMakayla783", -- bazuka
     "Breno010L", -- iloveyasminaa 14/10/26 30/12/99 Dono Slayer
     "LunaRougee", -- Beca
     "azakel_ofc", -- Ruan 26/08/26 22/05/29
     "itz_blackzinh01", -- Max 11/09/26 06/10/67
     "Ramon_6390", -- SOARES_G 11/09/26 27/01/54
-    "Ne0nFr0stbite7320", -- 𝓝𝓮𝔁𝔁𝓾𝓼 🩸 11/09/26 27/01/54
     "D4rkzin_312", -- XxXxXxX 11/09/26 27/01/54
     "Sadboy_LIEB", -- GTR R35 11/09/26 03/05/51
     "ByteBandit_ofici", -- ByteBandit 12/09/26 10/01/65
     "Flenzynx3_humbled", -- Kingzx 13/09/26 09/06/29
     "R7_dnxz", -- R7 14/09/26 10/08/64
-    "jvzin9729", -- Jvzin 14/09/26 29/01/54
-    "Joan45858", -- Liviablox 16/09/26 31/01/54
     "lorenzomo199", -- Lorenzo 16/09/26 01/02/54
     "joaoking667", -- joaoexe66 29/09/26 25/06/29
     "Keel_m5", -- ? 20/09/26 16/06/29
     "lylsgky", -- Cabelo 20/09/26 05/02/54
     "Agatha052002", -- Cabelu 28/09/26 19/03/32
     "XxCircuitCha0sxX96", -- Allan6767 29/09/26 14/02/54
-    "desconhecido01834", -- Jp 02/10/26 20/03/29
     "Rafinha4bloco", -- Rafael😁 02/10/26 17/02/54
     "Mafioso_GP4", -- Souzaxx 02/10/26 17/02/54
     "fernandomt5", -- ꧁༒☬𝙂𝙊𝘿_𝙇𝙐𝙁𝙁𝙔☬༒꧂ 03/10/26 18/02/54
     "Sammyleveibanimento", -- Sammy 03/10/26 18/02/54
-    "THXXGABRIELFF7", -- 777 16/10/26 03/03/54 Dono Do Slayer
     "Meliodas35ty8", -- Marcos 05/10/26 02/02/27
     "eojackrp", -- William 05/10/26 20/02/54
     "phlone4", -- Ph_di 05/10/26 20/02/54
-    "morangoaoleitejr", -- Jvzin 06/10/26 20/02/54
     "kaikeZIM71", -- Kaike333 06/10/26 21/02/54
     "IsukuMidor1ya", -- ⭒𝐍𝐄𝐗𝐔𝐒 08/10/26 04/07/29
     "sixsevenr6767", -- Kawê 09/10/26 24/02/54 Moderador
-    "sehae2073567", -- Vxry 09/10/26 05/07/29
-    "sou_ruimdetiro", -- matobitch 10/10/26 25/02/54
     "bbzin7765", -- q01o3u 10/10/26 08/02/27 Farmador de aura master
     "aqeoguest777", -- 𝔎𝔞𝔨𝔞 𝔡𝔦𝔳𝔲𝔩𝔤𝔞𝔡𝔬𝔯 14/10/26 01/03/54 influenciador
     "Depression_00000", -- GTR R35 16/10/26 03/03/54
     "art124195", -- Arthur 17/10/26 03/03/54
-    "ster234567freefire", -- Slayer Hub | Admin 17/10/26 13/07/29 love of 666Theux
     "gatinhasapec1", -- Lanny_spk 18/10/26 05/03/54 Moderator
     "uCzVpUkMsFF", -- 736830 21/10/26 18/02/27
     "AMINNA343", -- Inapropriad2 23/10/26 10/03/54 o impróprio
@@ -50,10 +40,8 @@ return {
     "Ak_74OutraConta", -- ~{🫪[🫸★Ak-74 ★🫷]🫪}~ 28/10/26 14/03/54
     "alisson02125", -- WIN BESTA FERA 💅 03/11/26 21/03/54 Admin
     "wafaa6tj830", -- Gabb1d_gb💮 02/11/26 01/01/27 Dkzin7
-    "jvzintemporario", -- Jvzin 06/11/26 23/03/54 frente da moderação
     "kawazaki2812", -- KAIOR MENINO DE PROGRAMA 07/11/26 24/03/54 Kaio Moderator
     "DOMINGOS4440", -- 𝙳𝙾𝙽𝙾 𝙳𝙰 𝙵𝙻𝙰𝚂𝙷𝙾 13/11/26 31/03/54 CLAUDINHXZ ADM
-    "Avynerjuan2012", -- 𝓓𝓫𝓪𝓬𝓸𝓷 30/11/26 17/04/54 DBACON ADMIN
     "Pico3006", -- Aranha 15/11/26 02/04/54
     "mari_mariamaa", -- joaoexe77 18/11/26 05/04/54
     "Joaoking887", -- joaoexe66 19/12/26 06/05/54 ADM
@@ -62,10 +50,5 @@ return {
     "Arthurenz5", -- ꧁༒j𝓶รℝock༒꧂ 19/12/26 06/05/54
     "VITORFFPRO123", -- ! 𝙽𝚣𝚡 19/12/26 06/05/54 Nzx O Mas Brabo
     "cubel_artigo244", -- Dh 20/12/26 19/01/27
-    "talysonsil", -- Baiano 24/12/26 11/05/54 ADM
-    "Mikael08022", -- mikael086744 26/12/26 02/01/27
-    "ligapra_90028922", -- mkzinho06369 27/12/26 03/01/27
-    "Vetzoy125", -- 7_vetz_39779 28/12/26 04/01/27
-    "Davi77177777", -- original_smpp27 28/12/26 04/01/27
-    "RIP_indra98519" -- datk2244 28/12/26 04/01/27
+    "talysonsil" -- Baiano 24/12/26 11/05/54 ADM
 }
