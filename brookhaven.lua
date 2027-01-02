@@ -51,5 +51,6 @@ return {
     "cubel_artigo244", -- Dh 20/12/26 19/01/27
     "talysonsil", -- Baiano 24/12/26 11/05/54 ADM
     "vinizim398", -- sadxzz_._44657 30/12/26 06/01/27
-    "cleitin43998" -- miguelito045451 30/12/26 06/01/27
+    "cleitin43998", -- miguelito045451 30/12/26 06/01/27
+    "patinholoko229" -- pcx_proxy 02/01/27 09/01/27
 }
